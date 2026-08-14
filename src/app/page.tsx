@@ -367,20 +367,42 @@ export default function Home() {
         {!isChatMode ? (
           <motion.div
             key="home-view"
-            initial={{ opacity: 0, scale: 0.98 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.97, y: -10 }}
-            transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+            variants={{
+              hidden: { opacity: 0 },
+              show: {
+                opacity: 1,
+                transition: {
+                  staggerChildren: 0.15,
+                  delayChildren: 0.1,
+                }
+              },
+              exit: { opacity: 0, scale: 0.97, y: -10, transition: { duration: 0.35, ease: [0.16, 1, 0.3, 1] } }
+            }}
+            initial="hidden"
+            animate="show"
+            exit="exit"
             className="relative flex flex-col items-center justify-center w-full h-full z-10 px-4 py-6 overflow-y-auto"
           >
-            <div className="absolute inset-x-0 bottom-0 flex justify-center overflow-hidden pointer-events-none opacity-100">
+            <motion.div 
+              variants={{
+                hidden: { opacity: 0 },
+                show: { opacity: 1, transition: { duration: 1 } }
+              }}
+              className="absolute inset-x-0 bottom-0 flex justify-center overflow-hidden pointer-events-none"
+            >
               <div className="hidden bg-gradient-to-b from-neutral-500/10 to-neutral-500/0 bg-clip-text text-[10rem] leading-none font-black text-transparent select-none sm:block lg:text-[16rem]" style={{ marginBottom: "-2.5rem" }}>
                 Portfolio
               </div>
-            </div>
+            </motion.div>
 
             <div className="flex flex-col items-center text-center z-20 w-full max-w-4xl">
-              <div className="relative overflow-hidden bg-white/10 rounded-[2rem] h-32 w-32 sm:h-44 sm:w-44 md:h-52 md:w-52 mb-4 hover:scale-105 transition-transform duration-300">
+              <motion.div 
+                variants={{
+                  hidden: { opacity: 0, scale: 0.8, y: 20 },
+                  show: { opacity: 1, scale: 1, y: 0, transition: { type: "spring", stiffness: 300, damping: 25 } }
+                }}
+                className="relative overflow-hidden bg-white/10 rounded-[2rem] h-32 w-32 sm:h-44 sm:w-44 md:h-52 md:w-52 mb-4 hover:scale-105 transition-transform duration-300"
+              >
                 <img
                   src="/memoji.png"
                   alt="Tejas Memoji"
@@ -393,21 +415,33 @@ export default function Home() {
                     }
                   }}
                 />
-              </div>
+              </motion.div>
 
-              <div className="pointer-events-none flex flex-col items-center text-center mb-6 max-w-3xl px-2">
+              <motion.div 
+                variants={{
+                  hidden: { opacity: 0, y: 20 },
+                  show: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 300, damping: 25 } }
+                }}
+                className="pointer-events-none flex flex-col items-center text-center mb-6 max-w-3xl px-2"
+              >
                 <h2 className="text-neutral-800 font-bold text-lg sm:text-xl md:text-2xl">
                   Hey, I'm Tejas Solanki
                 </h2>
                 <h1 className="font-black tracking-tight text-neutral-900 text-3xl sm:text-5xl md:text-6xl mt-1.5 leading-[1.1]">
                   AI Engineer & Software Developer
                 </h1>
-              </div>
+              </motion.div>
 
-              <div className="w-full flex flex-col items-center justify-center z-30">
+              <motion.div 
+                variants={{
+                  hidden: { opacity: 0, y: 20 },
+                  show: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 300, damping: 25 } }
+                }}
+                className="w-full flex flex-col items-center justify-center z-30"
+              >
                 <ChatInterface isChatMode={false} onSearch={handleSearch} isLoading={isLoading} />
                 <ActionButtons isChatMode={false} onActionClick={handleSearch} />
-              </div>
+              </motion.div>
             </div>
           </motion.div>
         ) : (
