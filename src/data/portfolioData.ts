@@ -52,10 +52,12 @@ export const portfolioData = {
     email: "tejassolanki176@gmail.com"
   },
   skills: [
-    { category: "AI / ML & Automation", skills: ["Computer Vision", "OpenCV", "MediaPipe", "Face Recognition", "Generative AI & LLMs", "pywinauto", "pynput"] },
-    { category: "Backend & APIs", skills: ["Node.js", "Express.js", "Python", "Flask", "REST APIs", "API Integrations"] },
-    { category: "Database & Languages", skills: ["MySQL", "MongoDB", "Python", "Java", "C++"] },
-    { category: "Frontend", skills: ["HTML5", "CSS3", "JavaScript", "React.js", "Next.js"] }
+    { category: "AI / Machine Learning", skills: ["Computer Vision", "OpenCV", "MediaPipe", "Face Recognition", "Applied Machine Learning", "Generative AI & LLMs"] },
+    { category: "Tools & Concepts", skills: ["pywinauto", "pynput", "Git/GitHub", "DSA", "System Design", "Automation"] },
+    { category: "Programming Languages", skills: ["Python", "Java", "C++"] },
+    { category: "Backend", skills: ["Node.js", "Express.js", "Python", "Flask", "REST APIs", "API Integrations"] },
+    { category: "Database", skills: ["MySQL", "MongoDB"] },
+    { category: "Frontend", skills: ["HTML", "CSS", "JavaScript", "React.js", "Next.js"] }
   ],
   projects: [
     {

@@ -156,7 +156,7 @@ export default function Home() {
                 </div>
                 <div className="flex flex-wrap gap-2.5 mt-1">
                   {cat.skills && cat.skills.map((skill: string, i: number) => {
-                    const preferredSkills = ["Computer Vision", "Generative AI & LLMs", "Python", "Flask", "React.js", "Next.js", "Node.js", "MongoDB"];
+                    const preferredSkills = ["Computer Vision", "Applied Machine Learning", "Generative AI & LLMs", "System Design", "Automation", "Python", "C++", "Node.js", "Express.js", "Flask", "API Integrations", "MongoDB", "Next.js"];
                     const isPreferred = preferredSkills.includes(skill);
                     return (
                       <span 
