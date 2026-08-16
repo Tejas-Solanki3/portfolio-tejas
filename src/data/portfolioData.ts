@@ -82,15 +82,14 @@ export const portfolioData = {
       description: "Browser-based AI proctoring prototype using Flask, MediaPipe, and OpenCV for real-time exam monitoring. Implemented multi-face anomaly detection and continuous face-presence tracking to flag suspicious exam behavior alongside auto-grading.",
       techstack: ["MediaPipe", "Computer Vision", "OpenCV", "Flask", "Python"],
       demoUrl: "https://www.linkedin.com/posts/tejas-solanki2006_edtech-ai-flask-activity-7363871384864727040-F9Dv?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFCWA4gB2R3sDQHcQenTUy7gk2tIfsC18cA",
-      githubUrl: "https://github.com/Tejas-Solanki3/SecureExam-Lite"
+      githubUrl: "https://github.com/Tejas-Solanki3/Secure_Exam"
     },
     {
       title: "Gesture-Controlled Combat",
       category: "Pose Estimation & AI Gaming",
       description: "Real-time gesture-recognition system enabling controller-free gameplay of Street Fighter IV using webcam body tracking. Combines MediaPipe 33-point pose estimation with OpenCV frame processing and pynput for sub-frame latency game move execution.",
       techstack: ["MediaPipe", "OpenCV", "Pose Estimation", "pynput", "Python", "HCI"],
-      demoUrl: "https://www.linkedin.com/posts/tejas-solanki2006_artificialintelligence-computervision-gesturerecognition-activity-7346047514065707009-0B0E?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFCWA4gB2R3sDQHcQenTUy7gk2tIfsC18cA",
-      githubUrl: "https://github.com/Tejas-Solanki3/Gesture-Combat"
+      demoUrl: "https://www.linkedin.com/posts/tejas-solanki2006_artificialintelligence-computervision-gesturerecognition-activity-7346047514065707009-0B0E?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFCWA4gB2R3sDQHcQenTUy7gk2tIfsC18cA"
     }
   ],
   resume: {
