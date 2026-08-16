@@ -53,7 +53,7 @@ export const portfolioData = {
   },
   skills: [
     { category: "AI / Machine Learning", skills: ["Computer Vision", "OpenCV", "MediaPipe", "Face Recognition", "Applied Machine Learning", "Generative AI & LLMs"] },
-    { category: "Tools & Concepts", skills: ["pywinauto", "pynput", "Git/GitHub", "DSA", "System Design", "Automation"] },
+    { category: "Tools & Concepts", skills: ["pywinauto", "pynput", "Git/GitHub", "DSA", "System Design", "Automation", "BeautifulSoup4", "Selenium"] },
     { category: "Programming Languages", skills: ["Python", "Java", "C++"] },
     { category: "Backend", skills: ["Node.js", "Express.js", "Python", "Flask", "REST APIs", "API Integrations"] },
     { category: "Database", skills: ["MySQL", "MongoDB"] },
