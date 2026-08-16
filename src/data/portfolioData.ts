@@ -64,7 +64,8 @@ export const portfolioData = {
       description: "Automated attendance system eliminating proxy check-ins via real-time facial verification using dlib ResNet-34 (99.38% accuracy). Designed an optimized ML inference pipeline with frame downscaling and manual garbage collection on Python Flask to operate within tight memory constraints, paired with a Next.js/MongoDB dashboard.",
       techstack: ["Computer Vision", "Facial Recognition", "dlib ResNet-34", "Python", "Flask", "MongoDB", "Next.js"],
       liveUrl: "https://save-state-ai.vercel.app",
-      demoUrl: "https://www.linkedin.com/posts/tejas-solanki2006_artificialintelligence-machinelearning-computervision-activity-7476485001300230144-wYX7?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFCWA4gB2R3sDQHcQenTUy7gk2tIfsC18cA"
+      demoUrl: "https://www.linkedin.com/posts/tejas-solanki2006_artificialintelligence-machinelearning-computervision-activity-7476485001300230144-wYX7?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFCWA4gB2R3sDQHcQenTUy7gk2tIfsC18cA",
+      githubUrl: "https://github.com/Tejas-Solanki3/SaveState"
     },
     {
       title: "OttoAI",
@@ -72,21 +73,24 @@ export const portfolioData = {
       description: "Intelligent personal operations AI agent consolidating scattered daily workflows into an AI-orchestrated dashboard. Built with a FastAPI backend coordinating LLM pipelines across 4+ Google services (Gmail, Docs, Calendar, Fit) with full OAuth token flows for automated summarization and task execution.",
       techstack: ["LLMs", "Generative AI", "FastAPI", "Python", "OAuth 2.0", "Workflow Automation"],
       liveUrl: "https://otto-ai.vercel.app",
-      demoUrl: "https://www.linkedin.com/posts/tejas-solanki2006_buildinpublic-aiproducts-productengineering-activity-7464898309061599232-Kv75?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFCWA4gB2R3sDQHcQenTUy7gk2tIfsC18cA"
+      demoUrl: "https://www.linkedin.com/posts/tejas-solanki2006_buildinpublic-aiproducts-productengineering-activity-7464898309061599232-Kv75?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFCWA4gB2R3sDQHcQenTUy7gk2tIfsC18cA",
+      githubUrl: "https://github.com/Tejas-Solanki3/OttoAI"
     },
     {
       title: "SecureExam Lite",
       category: "AI Vision Proctoring",
       description: "Browser-based AI proctoring prototype using Flask, MediaPipe, and OpenCV for real-time exam monitoring. Implemented multi-face anomaly detection and continuous face-presence tracking to flag suspicious exam behavior alongside auto-grading.",
       techstack: ["MediaPipe", "Computer Vision", "OpenCV", "Flask", "Python"],
-      demoUrl: "https://www.linkedin.com/posts/tejas-solanki2006_edtech-ai-flask-activity-7363871384864727040-F9Dv?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFCWA4gB2R3sDQHcQenTUy7gk2tIfsC18cA"
+      demoUrl: "https://www.linkedin.com/posts/tejas-solanki2006_edtech-ai-flask-activity-7363871384864727040-F9Dv?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFCWA4gB2R3sDQHcQenTUy7gk2tIfsC18cA",
+      githubUrl: "https://github.com/Tejas-Solanki3/SecureExam-Lite"
     },
     {
       title: "Gesture-Controlled Combat",
       category: "Pose Estimation & AI Gaming",
       description: "Real-time gesture-recognition system enabling controller-free gameplay of Street Fighter IV using webcam body tracking. Combines MediaPipe 33-point pose estimation with OpenCV frame processing and pynput for sub-frame latency game move execution.",
       techstack: ["MediaPipe", "OpenCV", "Pose Estimation", "pynput", "Python", "HCI"],
-      demoUrl: "https://www.linkedin.com/posts/tejas-solanki2006_artificialintelligence-computervision-gesturerecognition-activity-7346047514065707009-0B0E?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFCWA4gB2R3sDQHcQenTUy7gk2tIfsC18cA"
+      demoUrl: "https://www.linkedin.com/posts/tejas-solanki2006_artificialintelligence-computervision-gesturerecognition-activity-7346047514065707009-0B0E?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFCWA4gB2R3sDQHcQenTUy7gk2tIfsC18cA",
+      githubUrl: "https://github.com/Tejas-Solanki3/Gesture-Combat"
     }
   ],
   resume: {
