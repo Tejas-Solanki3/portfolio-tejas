@@ -356,7 +356,7 @@ export default function Home() {
                   <input type="text" placeholder="John Doe" className="bg-white border border-neutral-200/80 rounded-xl px-4 py-2.5 text-sm text-neutral-800 placeholder:text-neutral-400 focus:outline-none focus:border-neutral-400 transition-colors shadow-sm w-full min-w-0" required />
                 </div>
                 <div className="flex flex-col gap-1">
-                  <label className="text-[11px] font-bold text-neutral-500 uppercase tracking-wider ml-1">Reply To</label>
+                  <label className="text-[11px] font-bold text-neutral-500 uppercase tracking-wider ml-1">Your Email</label>
                   <input type="email" placeholder="you@example.com" className="bg-white border border-neutral-200/80 rounded-xl px-4 py-2.5 text-sm text-neutral-800 placeholder:text-neutral-400 focus:outline-none focus:border-neutral-400 transition-colors shadow-sm w-full min-w-0" required />
                 </div>
                 <div className="flex flex-col gap-1">
