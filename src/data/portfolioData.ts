@@ -10,7 +10,7 @@ export const portfolioData = {
     {
       role: "Software Developer Intern",
       company: "8bits Technologies",
-      period: "April 2026 to Present, Sept 2025 to Dec 2025",
+      period: "April 2026 to December 2026, Sept 2025 to Dec 2025",
       highlights: [
         "Engineered GUI automation solutions for Windows desktop applications in Python using the pywinauto library, streamlining repetitive client workflows",
         "Designed and shipped custom automation scripts that reduced manual work and improved operational efficiency across client projects, applying strong software engineering and debugging practices"
