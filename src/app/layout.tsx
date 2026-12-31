@@ -20,7 +20,7 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  title: "Tejas Solanki — AI Engineer & Software Developer",
+  title: "Tejas Solanki - AI Engineer & Software Developer",
   description:
     "AI Engineer and Software Developer building production-grade intelligent systems, LLM agents, and automation workflows.",
   icons: {
