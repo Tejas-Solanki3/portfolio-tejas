@@ -218,7 +218,7 @@ export default function Home() {
         <section className="p-5 sm:p-6">
           <div className="w-full h-36 sm:h-48 rounded-xl overflow-hidden border border-[var(--border)] relative bg-[var(--surface)]">
             <img
-              src="/banner.jpg"
+              src="/banner.gif"
               alt="Portfolio Banner"
               className="w-full h-full object-cover object-[center_75%]"
             />
