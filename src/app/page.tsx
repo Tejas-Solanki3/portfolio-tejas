@@ -216,11 +216,11 @@ export default function Home() {
 
         {/* Hero Banner & Profile */}
         <section className="p-5 sm:p-6">
-          <div className="w-full h-36 sm:h-48 rounded-xl overflow-hidden border border-[var(--border)] relative bg-[var(--surface)]">
+          <div className="w-full h-32 sm:h-36 rounded-xl overflow-hidden border border-[var(--border)] relative bg-[var(--surface)] flex items-center justify-center">
             <img
               src="/banner.gif"
               alt="Portfolio Banner"
-              className="w-full h-full object-cover object-[center_60%]"
+              className="h-24 sm:h-28 w-auto object-contain"
             />
           </div>
 
