@@ -220,7 +220,7 @@ export default function Home() {
             <img
               src="/banner.gif"
               alt="Portfolio Banner"
-              className="w-full h-full object-cover object-[center_75%]"
+              className="w-full h-full object-cover object-[center_60%]"
             />
           </div>
 
