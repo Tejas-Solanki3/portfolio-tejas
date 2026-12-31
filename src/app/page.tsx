@@ -37,6 +37,36 @@ function LinkedinIcon({ className }: { className?: string }) {
 import { portfolioData } from "@/data/portfolioData";
 import PikachuCompanion from "@/components/PikachuCompanion";
 
+const HIGHLIGHT_TERMS = [
+  "GUI automation",
+  "pywinauto",
+  "custom automation scripts",
+  "user engagement strategies",
+  "platform design principles",
+  "National-level hackathon",
+  "4th Runner-Up",
+  "₹50,000 cash prize",
+  "₹7,000 prize",
+  "PanIIT Alumni India",
+  "ITM Group of Institutions",
+  "consistent excellence",
+  "engineering leadership",
+];
+
+function highlightText(text: string) {
+  const regex = new RegExp(`(${HIGHLIGHT_TERMS.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`, "gi");
+  const parts = text.split(regex);
+  return parts.map((part, i) =>
+    HIGHLIGHT_TERMS.some((term) => term.toLowerCase() === part.toLowerCase()) ? (
+      <strong key={i} className="text-[var(--fg)] font-medium">
+        {part}
+      </strong>
+    ) : (
+      part
+    )
+  );
+}
+
 const INDEX_ITEMS = [
   { id: "about", label: "About" },
   { id: "experience", label: "Experience" },
@@ -375,7 +405,7 @@ export default function Home() {
                   {exp.highlights.map((h, i) => (
                     <li key={i} className="flex gap-2">
                       <span className="text-[var(--muted)] select-none">–</span>
-                      <span>{h}</span>
+                      <span>{highlightText(h)}</span>
                     </li>
                   ))}
                 </ul>
@@ -518,7 +548,7 @@ export default function Home() {
                     {item.title}
                   </div>
                   <p className="text-xs text-[var(--muted)] mt-0.5">
-                    {item.description}
+                    {highlightText(item.description)}
                   </p>
                 </div>
                 <span className="self-start sm:self-center shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded text-[11px] font-mono border border-[var(--border)] text-[var(--muted)]">

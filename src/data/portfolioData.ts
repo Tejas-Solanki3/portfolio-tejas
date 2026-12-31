@@ -52,12 +52,12 @@ export const portfolioData = {
     email: "tejassolanki176@gmail.com"
   },
   skills: [
-    { category: "AI / Machine Learning", skills: ["Computer Vision", "OpenCV", "MediaPipe", "Face Recognition", "Applied Machine Learning", "Generative AI & LLMs"] },
-    { category: "Tools & Concepts", skills: ["pywinauto", "pynput", "Git/GitHub", "DSA", "System Design", "Automation", "BeautifulSoup4", "Selenium"] },
-    { category: "Programming Languages", skills: ["Python", "Java", "C++"] },
-    { category: "Backend", skills: ["Node.js", "Express.js", "Python", "Flask", "REST APIs", "API Integrations"] },
-    { category: "Database", skills: ["MySQL", "MongoDB"] },
-    { category: "Frontend", skills: ["HTML", "CSS", "JavaScript", "React.js", "Next.js"] }
+    { category: "AI / Machine Learning", skills: ["Computer Vision", "OpenCV", "MediaPipe", "Face Recognition", "Applied Machine Learning", "Generative AI & LLMs", "RAG", "Vector Databases", "NumPy", "Pandas", "Scikit-learn"] },
+    { category: "Tools & Concepts", skills: ["pywinauto", "pynput", "Git/GitHub", "DSA", "System Design", "Automation", "BeautifulSoup4", "Selenium", "Playwright", "AWS", "Docker"] },
+    { category: "Programming Languages", skills: ["Python", "Java", "C++", "JavaScript"] },
+    { category: "Backend", skills: ["Node.js", "Express.js", "Python", "Flask", "FastAPI", "REST APIs", "API Integrations"] },
+    { category: "Database", skills: ["MySQL", "MongoDB", "PostgreSQL", "Supabase"] },
+    { category: "Frontend", skills: ["HTML", "CSS", "JavaScript", "React.js", "Next.js", "Flutter"] }
   ],
   projects: [
     {
